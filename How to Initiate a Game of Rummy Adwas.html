@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Initiate a Game of Rummy Adwas</title>
+  <meta name="description" content="Official guide on how to choose the first dealer, deal fairly counterclockwise, run the demand phase, and start a hand of Rummy Adwas.">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.12);
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+      color: #ffffff;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--accent);
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      padding-left: 0.75rem;
+      border-left: 3px solid var(--accent);
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    ul, ol {
+      margin: 0.75rem 0 1.25rem 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    code {
+      background: #0f172a;
+      color: #fbbf24;
+      padding: 0.15rem 0.4rem;
+      border-radius: 5px;
+      font-size: 0.92em;
+      border: 1px solid var(--border);
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 10px;
+      padding: 1.1rem 1.25rem;
+      margin: 1.25rem 0;
+    }
+
+    .callout strong {
+      color: var(--accent);
+    }
+
+    .pattern-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+      margin: 1rem 0 1.25rem;
+    }
+
+    .pattern-card {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .pattern-card .code-title {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .pattern-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <article class="container">
+    <header>
+      <span class="badge">Rummy Adwas • Official Rulebook</span>
+      <h1>How to Initiate a Game of Rummy Adwas</h1>
+      <p class="lead">
+        Before the jokers are slotted, before <strong>Fix 40+</strong> comes into play, and before anyone starts sweating a <strong>Hakma</strong>, you have to get the cards on the table properly. Here is the exact sequence for starting a hand.
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Choosing the First Dealer</h2>
+      <ol>
+        <li>Shuffle both decks together (including all 8 joker-equivalents) and spread the cards face-down across the table.</li>
+        <li>Each player picks one random card from the spread.</li>
+        <li>
+          <strong>The lowest card deals first.</strong> Card ranking for the draw goes from lowest to highest:
+          <ul>
+            <li><strong>Jokers (including the <code>2♦</code>)</strong> are the lowest of all.</li>
+            <li><strong>Aces</strong> count as <strong>1</strong>, making them the lowest numbered card right after jokers.</li>
+            <li><strong>2 through King</strong> follow in standard ascending order.</li>
+          </ul>
+        </li>
+        <li><strong>Tie-breaker:</strong> If two or more players pull the same value, <em>only</em> those tied players draw again until a single dealer is decided.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>2. The Deal (Counterclockwise &amp; Fair Distribution)</h2>
+      <p>
+        Once the dealer is set, they shuffle the deck and deal <strong>counterclockwise</strong> (starting to their <strong>right</strong> and circling back to themselves) until the final hand counts are:
+      </p>
+      <ul>
+        <li><strong>15 cards</strong> for the dealer</li>
+        <li><strong>14 cards</strong> for every other player</li>
+      </ul>
+
+      <p>Different dealers have different rhythms, and any of these exact patterns are valid as long as the distribution stays strictly fair:</p>
+
+      <div class="pattern-grid">
+        <div class="pattern-card">
+          <div class="code-title">3–2–2–2</div>
+          <p>Dealer takes 3 cards on the opening pass, then deals 2 cards to each player counterclockwise until reaching 15–14–14–14.</p>
+        </div>
+        <div class="pattern-card">
+          <div class="code-title">2–1–1–1</div>
+          <p>Dealer takes 2 cards on the opening pass, then deals 1 card at a time to everyone counterclockwise until reaching 15–14–14–14.</p>
+        </div>
+        <div class="pattern-card">
+          <div class="code-title">1–2–2–2</div>
+          <p>Everyone gets dealt 1–2–2–2 counterclockwise, and on the final pass the dealer adds <strong>2</strong> more cards to their own side—making their final packet <strong>3</strong>.</p>
+        </div>
+        <div class="pattern-card">
+          <div class="code-title">2–2–2–2</div>
+          <p>Everyone receives pairs counterclockwise, and on the very last combo the dealer adds <strong>1</strong> extra card to their own side—making their final packet <strong>3</strong>.</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Strict Distribution Rules:</strong>
+        <ul>
+          <li><strong>The Golden Rule (Max Difference of 1):</strong> At any point during the deal, players' card counts may only differ by <strong>at most 1 card</strong>. Uneven distribution is strictly forbidden—you cannot use chaotic combos like <code>5–4–2</code> and try to "fix" the totals at the end, even if everyone eventually lands on 14/15 cards.</li>
+          <li><strong>The Cap of 3:</strong> The highest packet any player can ever receive in a single pass is <strong>3 cards</strong>, and <strong>only the dealer</strong> may take a packet of 3—strictly <strong>once</strong>, either at the very beginning or at the very end of the deal.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. The Demand Phase</h2>
+      <p>
+        Before the first card is thrown, the <strong>Demand</strong> goes around the table <strong>counterclockwise</strong>, starting to the dealer's right—meaning the <strong>dealer always demands last</strong>. (As always, if a player is holding 3 or more jokers, <strong>Hakma</strong> automatically applies.)
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Starting the Hand</h2>
+      <p>
+        Regardless of who ended up demanding the play, <strong>the dealer always kicks off the round by throwing the first discard</strong> from their 15-card hand.
+      </p>
+      <p>
+        The moment that first card hits the table, everyone is sitting on an equal <strong>14 cards</strong>, and the round moves straight into the standard <em>draw → meld/extend → discard</em> loop.
+      </p>
+    </section>
+
+    <footer>
+      Rummy Adwas Official Rulebook • Kasserine, Tunisia
+    </footer>
+  </article>
+</body>
+</html>
